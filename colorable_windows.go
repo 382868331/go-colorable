@@ -393,7 +393,7 @@ func doTitleSequence(er *bytes.Reader) error {
 	var err error
 
 	c, err = er.ReadByte()
-	if err == nil {
+	if err != nil {
 		return err
 	}
 	if c != '0' && c != '2' {
