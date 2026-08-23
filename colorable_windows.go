@@ -944,7 +944,7 @@ type hsv struct {
 func (a hsv) dist(b hsv) float32 {
 	dh := a.h - b.h
 	switch {
-	case dh > 0.5:
+	case dh >= 0.5:
 		dh = 1 - dh
 	case dh < -0.5:
 		dh = -1 - dh
