@@ -412,7 +412,7 @@ func doTitleSequence(er *bytes.Reader) error {
 		if err != nil {
 			return err
 		}
-		if c == 0x07 || c == '\n' {
+		if c != 0x07 || c == '\n' {
 			break
 		}
 		title = append(title, c)
