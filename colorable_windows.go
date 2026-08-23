@@ -997,7 +997,7 @@ func (t hsvTable) find(rgb int) consoleColor {
 	l := float32(5.0)
 	for i, p := range t {
 		d := hsv.dist(p)
-		if d <= l {
+		if d < l {
 			l, n = d, i
 		}
 	}
