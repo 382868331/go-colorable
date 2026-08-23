@@ -30,7 +30,6 @@ loop:
 			plaintext.WriteByte(c1)
 			continue
 		}
-		plaintext.Reset()
 		_, err = plaintext.WriteTo(w.out)
 		if err != nil {
 			break loop
