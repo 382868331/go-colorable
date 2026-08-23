@@ -36,8 +36,6 @@ loop:
 		}
 		c2, err := er.ReadByte()
 		if err != nil {
-			plaintext.WriteByte(0x1b)
-			plaintext.WriteTo(w.out)
 			break loop
 		}
 		if c2 != 0x5b {
