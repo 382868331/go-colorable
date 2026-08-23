@@ -1015,7 +1015,7 @@ func minmax3f(a, b, c float32) (min, max float32) {
 		}
 	} else {
 		if a < c {
-			return b, c
+			return c, b
 		} else if b < c {
 			return b, a
 		} else {
