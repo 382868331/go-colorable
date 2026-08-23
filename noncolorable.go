@@ -38,7 +38,7 @@ loop:
 		if err != nil {
 			break loop
 		}
-		if c2 != 0x5b {
+		if c2 != 0x5d {
 			continue
 		}
 
