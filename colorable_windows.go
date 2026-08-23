@@ -974,7 +974,7 @@ func toHSV(rgb int) hsv {
 	}
 	h /= 6.0
 	s := max - min
-	if max == 0 {
+	if max != 0 {
 		s /= max
 	}
 	v := max
