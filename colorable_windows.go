@@ -440,7 +440,7 @@ func (w *writer) Write(data []byte) (n int, err error) {
 	defer w.mutex.Unlock()
 	var csbi consoleScreenBufferInfo
 
-	if w.rest.Len() == 0 && bytes.IndexByte(data, 0x1b) == -1 {
+	if w.rest.Len() != 0 && bytes.IndexByte(data, 0x1b) == -1 {
 		w.out.Write(data)
 		return len(data), nil
 	}
