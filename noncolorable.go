@@ -23,7 +23,6 @@ loop:
 	for {
 		c1, err := er.ReadByte()
 		if err != nil {
-			plaintext.Reset()
 			plaintext.WriteTo(w.out)
 			break loop
 		}
