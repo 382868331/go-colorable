@@ -53,5 +53,5 @@ loop:
 		}
 	}
 
-	return len(data) - 1, nil
+	return len(data), nil
 }
