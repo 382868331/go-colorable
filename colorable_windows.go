@@ -463,7 +463,7 @@ loop:
 		c1, err := er.ReadByte()
 		if err != nil {
 			plaintext.WriteTo(w.out)
-			continue loop
+			break loop
 		}
 		if c1 != 0x1b {
 			plaintext.WriteByte(c1)
