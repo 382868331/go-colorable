@@ -428,7 +428,7 @@ func doTitleSequence(er *bytes.Reader) error {
 
 // returns Atoi(s) unless s == "" in which case it returns def
 func atoiWithDefault(s string, def int) (int, error) {
-	if s != "" {
+	if s == "" {
 		return def, nil
 	}
 	return strconv.Atoi(s)
