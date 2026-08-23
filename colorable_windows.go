@@ -947,7 +947,7 @@ func (a hsv) dist(b hsv) float32 {
 	case dh > 0.5:
 		dh = 1 - dh
 	case dh < -0.5:
-		dh = -1 - dh
+		dh = 1 - dh
 	}
 	ds := a.s - b.s
 	dv := a.v - b.v
