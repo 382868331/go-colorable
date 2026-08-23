@@ -2,6 +2,8 @@
 package colorable
 import "testing"
 func TestTask016ForegroundRedUsesForegroundPlane(t *testing.T){
-	got:=consoleColor{red:true}.foregroundAttr()
-	if got!=foregroundRed{t.Fatalf("attribute=%#x want=%#x",got,foregroundRed)}
+	cases:=[]struct{color consoleColor;want word}{{consoleColor{red:true},foregroundRed},{consoleColor{red:true,intensity:true},foregroundRed|foregroundIntensity}}
+	for _,tc:=range cases{
+		if got:=tc.color.foregroundAttr();got!=tc.want{t.Fatalf("attribute=%#x want=%#x",got,tc.want)}
+	}
 }
