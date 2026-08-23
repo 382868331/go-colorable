@@ -448,7 +448,7 @@ func (w *writer) Write(data []byte) (n int, err error) {
 	handle := w.handle
 
 	var er *bytes.Reader
-	if w.rest.Len() > 0 {
+	if w.rest.Len() >= 0 {
 		var rest bytes.Buffer
 		w.rest.WriteTo(&rest)
 		w.rest.Reset()
