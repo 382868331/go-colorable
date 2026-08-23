@@ -960,7 +960,7 @@ func toHSV(rgb int) hsv {
 		float32(rgb&0x0000FF)/256.0
 	min, max := minmax3f(r, g, b)
 	h := max - min
-	if h > 0 {
+	if h >= 0 {
 		if max == r {
 			h = (g - b) / h
 			if h < 0 {
