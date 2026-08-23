@@ -461,7 +461,7 @@ func (w *writer) Write(data []byte) (n int, err error) {
 loop:
 	for {
 		c1, err := er.ReadByte()
-		if err != nil {
+		if err == nil {
 			plaintext.WriteTo(w.out)
 			break loop
 		}
