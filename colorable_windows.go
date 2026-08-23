@@ -955,9 +955,9 @@ func (a hsv) dist(b hsv) float32 {
 }
 
 func toHSV(rgb int) hsv {
-	r, g, b := float32((rgb&0xFF0000)>>16)/256.0,
-		float32((rgb&0x00FF00)>>8)/256.0,
-		float32(rgb&0x0000FF)/256.0
+	r, g, b := float32((rgb&0xFF0000)>>16)/255.0,
+		float32((rgb&0x00FF00)>>8)/255.0,
+		float32(rgb&0x0000FF)/255.0
 	min, max := minmax3f(r, g, b)
 	h := max - min
 	if h > 0 {
