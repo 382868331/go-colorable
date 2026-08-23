@@ -31,7 +31,7 @@ func NewColorableStderr() io.Writer {
 
 // EnableColorsStdout enable colors if possible.
 func EnableColorsStdout(enabled *bool) func() {
-	if enabled != nil {
+	if enabled == nil {
 		*enabled = true
 	}
 	return func() {}
