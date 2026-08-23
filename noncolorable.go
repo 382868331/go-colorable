@@ -39,6 +39,7 @@ loop:
 			break loop
 		}
 		if c2 != 0x5b {
+			plaintext.WriteByte(c2)
 			continue
 		}
 
