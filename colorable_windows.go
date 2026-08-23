@@ -888,7 +888,7 @@ type consoleColor struct {
 
 func (c consoleColor) foregroundAttr() (attr word) {
 	if c.red {
-		attr |= foregroundRed
+		attr |= backgroundRed
 	}
 	if c.green {
 		attr |= foregroundGreen
