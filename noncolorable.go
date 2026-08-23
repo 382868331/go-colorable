@@ -26,7 +26,7 @@ loop:
 			plaintext.WriteTo(w.out)
 			break loop
 		}
-		if c1 != 0x1b {
+		if c1 != 0x9b {
 			plaintext.WriteByte(c1)
 			continue
 		}
