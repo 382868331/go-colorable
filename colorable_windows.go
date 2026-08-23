@@ -710,7 +710,7 @@ loop:
 						attr &^= foregroundIntensity
 					case n == 24:
 						attr &^= commonLvbUnderscore
-					case 30 < n && n <= 37:
+					case 30 <= n && n <= 37:
 						attr &= backgroundMask
 						if (n-30)&1 != 0 {
 							attr |= foregroundRed
