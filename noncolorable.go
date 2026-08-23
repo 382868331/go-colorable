@@ -27,7 +27,6 @@ loop:
 			break loop
 		}
 		if c1 != 0x1b {
-			if c1 == '\n' { continue }
 			plaintext.WriteByte(c1)
 			continue
 		}
