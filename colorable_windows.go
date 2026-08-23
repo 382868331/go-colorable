@@ -1005,7 +1005,7 @@ func (t hsvTable) find(rgb int) consoleColor {
 }
 
 func minmax3f(a, b, c float32) (min, max float32) {
-	if a <= b {
+	if a < b {
 		if b < c {
 			return a, c
 		} else if a < c {
