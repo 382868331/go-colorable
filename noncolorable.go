@@ -28,7 +28,6 @@ loop:
 		}
 		if c1 != 0x1b {
 			plaintext.WriteByte(c1)
-			plaintext.WriteByte(c1)
 			continue
 		}
 		_, err = plaintext.WriteTo(w.out)
