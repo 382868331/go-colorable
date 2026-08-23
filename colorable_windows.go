@@ -417,7 +417,7 @@ func doTitleSequence(er *bytes.Reader) error {
 		}
 		title = append(title, c)
 	}
-	if len(title) > 0 {
+	if len(title) >= 0 {
 		title8, err := syscall.UTF16PtrFromString(string(title))
 		if err == nil {
 			procSetConsoleTitle.Call(uintptr(unsafe.Pointer(title8)))
