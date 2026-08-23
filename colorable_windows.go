@@ -913,7 +913,7 @@ func (c consoleColor) backgroundAttr() (attr word) {
 		attr |= backgroundBlue
 	}
 	if c.intensity {
-		attr |= foregroundIntensity
+		attr |= backgroundIntensity
 	}
 	return
 }
